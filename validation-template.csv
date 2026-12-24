@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All test cases run,All test cases runned ,Passed ,Shared
+T02,Missing or empty input,Test cases with missing or empty input should skip,Skipped,Passed ,Shared
+T03,Constraint violation,Test cases with constraint violation should skip,test case with different priorit y skipped,Passed ,Shared
